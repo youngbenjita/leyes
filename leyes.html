@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leyes Laborales de Protección - Chile</title>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+```
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+line-height: 1.6;
+min-height: 100vh;
+}
+
+nav {
+background: rgba(44, 62, 80, 0.95);
+backdrop-filter: blur(10px);
+padding: 15px 0;
+position: sticky;
+top: 0;
+z-index: 1000;
+box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+nav ul {
+list-style: none;
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 30px;
+padding: 0 20px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+font-weight: 600;
+transition: color 0.3s ease;
+padding: 5px 10px;
+}
+
+nav a:hover {
+color: #3498db;
+}
+
+.container {
+max-width: 1200px;
+margin: 0 auto;
+padding: 20px;
+}
+
+.header {
+background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+color: white;
+padding: 60px 30px;
+text-align: center;
+border-radius: 15px;
+margin-bottom: 40px;
+box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.header h1 {
+font-size: 2.8em;
+margin-bottom: 15px;
+text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.header p {
+font-size: 1.3em;
+opacity: 0.95;
+}
+
+.content {
+background: white;
+border-radius: 15px;
+padding: 40px;
+box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+margin-bottom: 30px;
+}
+
+.ley-section {
+margin-bottom: 50px;
+padding: 30px;
+background: #f8f9fa;
+border-radius: 15px;
+border-left: 6px solid;
+transition: all 0.3s ease;
+scroll-margin-top: 80px;
+}
+
+.ley-section:hover {
+transform: translateX(8px);
+box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.ley-acoso {
+border-left-color: #e74c3c;
+}
+
+.ley-inclusion {
+border-left-color: #3498db;
+}
+
+.ley-karin {
+border-left-color: #9b59b6;
+}
+
+.ley-section h2 {
+color: #2c3e50;
+margin-bottom: 20px;
+font-size: 2em;
+display: flex;
+align-items: center;
+gap: 15px;
+}
+
+.icon {
+font-size: 1.2em;
+}
+
+.ley-section h3 {
+color: #34495e;
+margin-top: 25px;
+margin-bottom: 12px;
+font-size: 1.4em;
+}
+
+.ley-section p {
+margin-bottom: 15px;
+color: #555;
+font-size: 1.05em;
+}
+
+.ley-section ul {
+margin-left: 25px;
+margin-bottom: 15px;
+}
+
+.ley-section li {
+margin-bottom: 10px;
+color: #555;
+font-size: 1.05em;
+}
+
+.destacado {
+background: linear-gradient(135deg, #fff3cd 0%, #ffe8a1 100%);
+border-left: 5px solid #ffc107;
+padding: 20px;
+margin: 25px 0;
+border-radius: 8px;
+box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.footer {
+background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+color: white;
+padding: 40px 30px;
+text-align: center;
+border-radius: 15px;
+margin-top: 40px;
+box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.footer p {
+margin: 10px 0;
+font-size: 1.1em;
+}
+
+.footer-contact {
+margin-top: 20px;
+padding-top: 20px;
+border-top: 2px solid rgba(255,255,255,0.3);
+}
+
+strong {
+color: #2c3e50;
+}
+
+.btn-top {
+position: fixed;
+bottom: 30px;
+right: 30px;
+background: #3498db;
+color: white;
+width: 50px;
+height: 50px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 1.5em;
+cursor: pointer;
+box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+transition: all 0.3s ease;
+text-decoration: none;
+}
+
+.btn-top:hover {
+background: #2980b9;
+transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+.header h1 {
+font-size: 2em;
+}
+
+.content {
+padding: 20px;
+}
+
+.ley-section {
+padding: 20px;
+}
+
+nav ul {
+flex-direction: column;
+gap: 10px;
+align-items: center;
+}
+}
+
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+.ley-section {
+animation: fadeIn 0.6s ease-out;
+}
+</style>
+```
+
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#acoso">Ley de Acoso Laboral</a></li>
+<li><a href="#inclusion">Ley de Inclusión</a></li>
+<li><a href="#karin">Ley Karin</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+
+```
+<div class="container">
+<div class="header" id="inicio">
+<h1>⚖️ Leyes Laborales de Protección</h1>
+<p>Conoce tus derechos en el trabajo</p>
+</div>
+
+<div class="content">
+<!-- Ley de Acoso Laboral -->
+<div class="ley-section ley-acoso" id="acoso">
+<h2><span class="icon">🚫</span> Ley de Acoso Laboral (Ley N° 20.607)</h2>
+
+<h3>¿Qué es el acoso laboral?</h3>
+<p>Es toda conducta que constituya agresión u hostigamiento ejercida por el empleador o por uno o más trabajadores, en contra de otro u otros trabajadores, por cualquier medio, que tenga como resultado atentar contra su dignidad o crear un entorno intimidatorio, hostil o humillante.</p>
+
+<h3>Características del acoso laboral:</h3>
+<ul>
+<li>Conductas reiteradas y sistemáticas</li>
+<li>Agresiones físicas o psicológicas</li>
+<li>Atentado contra la dignidad del trabajador</li>
+<li>Creación de ambiente hostil o intimidatorio</li>
+<li>Puede ser ejercido por superiores, pares o subordinados</li>
+</ul>
+
+<h3>Ejemplos de acoso laboral:</h3>
+<ul>
+<li>Insultos o descalificaciones constantes</li>
+<li>Aislamiento deliberado del trabajador</li>
+<li>Asignación de tareas degradantes o sin sentido</li>
+<li>Críticas destructivas y desproporcionadas</li>
+<li>Amenazas o intimidaciones</li>
+</ul>
+
+<div class="destacado">
+<strong>⚠️ Importante:</strong> El empleador tiene la obligación de investigar y sancionar el acoso laboral. Las denuncias deben realizarse dentro de los 6 meses desde la última conducta de acoso.
+</div>
+</div>
+
+<!-- Ley de Inclusión -->
+<div class="ley-section ley-inclusion" id="inclusion">
+<h2><span class="icon">♿</span> Ley de Inclusión Laboral (Ley N° 21.015)</h2>
+
+<h3>Objetivo principal:</h3>
+<p>Promover la inclusión laboral de personas con discapacidad, estableciendo la reserva del 1% de los cargos en empresas de 100 o más trabajadores para personas con discapacidad o asignatarias de pensión de invalidez.</p>
+
+<h3>¿A quiénes aplica?</h3>
+<ul>
+<li>Empresas privadas con 100 o más trabajadores</li>
+<li>Organismos del Estado</li>
+<li>Municipalidades</li>
+</ul>
+
+<h3>Beneficios de la ley:</h3>
+<ul>
+<li>Subvención estatal por contratación de personas con discapacidad</li>
+<li>Bonificación por capacitación</li>
+<li>Apoyo técnico para ajustes razonables</li>
+<li>Promoción de ambientes laborales diversos e inclusivos</li>
+</ul>
+
+<h3>Derechos de trabajadores con discapacidad:</h3>
+<ul>
+<li>No discriminación en procesos de selección</li>
+<li>Ajustes razonables en el lugar de trabajo</li>
+<li>Igualdad de oportunidades y trato</li>
+<li>Protección especial contra despido</li>
+</ul>
+
+<div class="destacado">
+<strong>💡 Dato importante:</strong> Las empresas que no cumplan con la cuota del 1% deben realizar donaciones a proyectos o programas de asociaciones que promuevan la inclusión laboral.
+</div>
+</div>
+
+<!-- Ley Karin -->
+<div class="ley-section ley-karin" id="karin">
+<h2><span class="icon">💜</span> Ley Karin (Ley N° 21.643)</h2>
+
+<h3>¿Qué es la Ley Karin?</h3>
+<p>Promulgada en enero de 2024, esta ley modifica el Código del Trabajo para prevenir, investigar y sancionar el acoso laboral, sexual y la violencia en el trabajo, fortaleciendo los mecanismos de protección.</p>
+
+<h3>Principales aspectos:</h3>
+<ul>
+<li><strong>Prevención obligatoria:</strong> Empleadores deben implementar protocolos de prevención</li>
+<li><strong>Ambiente laboral seguro:</strong> Derecho fundamental de todos los trabajadores</li>
+<li><strong>Investigación efectiva:</strong> Procedimientos claros para investigar denuncias</li>
+<li><strong>Protección al denunciante:</strong> Prohibición de represalias</li>
+</ul>
+
+<h3>Obligaciones del empleador:</h3>
+<ul>
+<li>Elaborar e implementar un Protocolo de Prevención</li>
+<li>Capacitar a trabajadores sobre prevención de acoso y violencia</li>
+<li>Garantizar canales de denuncia seguros y confidenciales</li>
+<li>Investigar denuncias en plazo de 30 días</li>
+<li>Aplicar sanciones cuando corresponda</li>
+<li>Informar a los trabajadores sobre sus derechos</li>
+</ul>
+
+<h3>Tipos de violencia que aborda:</h3>
+<ul>
+<li>Acoso laboral (mobbing)</li>
+<li>Acoso sexual</li>
+<li>Violencia ejercida por terceros (clientes, proveedores)</li>
+<li>Maltrato laboral</li>
+</ul>
+
+<div class="destacado">
+<strong>🛡️ Protección especial:</strong> La Ley Karin prohíbe tomar represalias contra quien denuncia. El trabajador que denuncia no puede ser despedido ni sancionado por realizar una denuncia de buena fe.
+</div>
+
+<h3>¿Dónde denunciar?</h3>
+<p>Las denuncias pueden realizarse:</p>
+<ul>
+<li>Ante el empleador (según protocolo interno)</li>
+<li>En la Inspección del Trabajo</li>
+<li>A través de los canales establecidos en el protocolo de la empresa</li>
+</ul>
+</div>
+</div>
+
+<div class="footer" id="contacto">
+<p><strong>🔍 Recuerda:</strong> Conocer tus derechos es el primer paso para protegerlos</p>
+<p>Para más información, consulta con la Dirección del Trabajo o un abogado laboralista</p>
+<div class="footer-contact">
+<p><strong>📞 Dirección del Trabajo:</strong> 600 4300 800</p>
+<p><strong>🌐 Web:</strong> www.dt.gob.cl</p>
+<p><strong>📧 Email:</strong> consultas@dt.gob.cl</p>
+</div>
+</div>
+</div>
+
+<a href="#inicio" class="btn-top">↑</a>
+```
+
+</body>
+</html>
